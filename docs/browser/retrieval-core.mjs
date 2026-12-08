@@ -102,7 +102,7 @@ export function createRetriever(config,vectors){
       model:contract.model,model_revision:contract.model_revision,rrf:{zero_based_k:60,document_fusion:mode==='hybrid',passage_fusion:mode==='hybrid'},bm25:{k1:1.5,b:.75,title_included_once_per_chunk:true,stemming:false},
       graph:copy(contract.graph),elapsed_query_seconds:(performance.now()-started)/1000,embedding_inference_used:mode!=='lexical',python_socket_guard_enabled:false,execution_environment:'browser_worker_wasm',
       retrieved_context_is_untrusted_data:true,generative_answer:false,personal_skills_accredited:false,answerability_established:false,
-      snapshot_mode:'public-memory-R200-124',index_preparation_did_not_execute_Grok:true,source_snapshots:copy(contract.source_snapshots),chunk_selection_policy:contract.chunk_selection_policy,
+      snapshot_mode:'public-memory-R239-124',index_preparation_did_not_execute_Grok:true,source_snapshots:copy(contract.source_snapshots),chunk_selection_policy:contract.chunk_selection_policy,
       context_policy:contract.context_policy,query_embedding_calls:mode==='lexical'?0:1,
       context_bm25_input:'literal_body_text_without_title_prefix',context_requires_extra_query_embedding:false,context_sufficiency_established:false,
       ranking_algorithm_preserved_from_115:true,ranking_unchanged_from_115:false,results,retrieval_alternatives:alternatives,alternative_policy:contract.alternative_policy,
